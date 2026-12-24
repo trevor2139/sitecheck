@@ -1,0 +1,6 @@
+SiteCheck | sample.html | 5 findings
+  L1    Missing document language
+  L1    Missing page title
+  L3    Skipped heading level at h3
+  L4    Missing image alt attribute
+  L5    Missing file · missing.html
